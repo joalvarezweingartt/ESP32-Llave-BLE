@@ -1,0 +1,20 @@
+# Secrets (contiene llaves privadas, contraseñas, etc.)
+secrets.h
+# Pero NO secrets.h.example (mantenemos la plantilla en git)
+
+# PlatformIO build
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Compiled binaries
+*.elf
+*.bin
+*.hex
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
